@@ -1,0 +1,8 @@
+﻿,Patient_ID,Age,Gender,Disease,Hospital,Admission_Date,Discharge_Date,Bill_Amount
+0,1,45,Male,Diabetes,Apollo,2024-01-10,2024-01-15,15000
+1,2,30,Female,Flu,Fortis,2024-02-12,2024-02-14,5000
+2,3,60,Male,Heart Disease,AIIMS,2024-03-01,2024-03-10,50000
+3,4,25,Female,Asthma,Apollo,2024-04-05,2024-04-07,7000
+4,5,50,Male,Cancer,Fortis,2024-05-10,2024-05-20,80000
+5,6,35,Female,Diabetes,AIIMS,2024-06-01,2024-06-05,12000
+6,7,28,Male,Flu,Apollo,2024-06-15,2024-06-18,4000
